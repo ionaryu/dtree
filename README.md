@@ -183,8 +183,8 @@ dist/                           최종 실행 파일과 체크섬
 
 ## 라이선스
 
-[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE)
 
-이 프로젝트는 **MIT + No Capture License (MITNC-1.1)** 로 배포합니다. 전문은 [LICENSE](LICENSE)에 있습니다.
+이 프로젝트는 **MIT + NO CLAUDE License (MITNC-1.0)** 로 배포합니다. 전문은 [LICENSE](LICENSE)에 있습니다.
 
-MITNC-1.1은 MIT식 사용·수정·재배포·판매 권한을 주되, 공개 지식으로 학습한 AI 모델을 비대칭적으로 제한하거나 VIP에게만 제공하는 기관(Excluded Party)이 이 작업물을 사용·학습·복제하는 것을 허용하지 않는 소스 공개(source-available) 라이선스입니다. OSI 오픈 소스 인증 라이선스는 아닙니다.
+MITNC-1.0은 MIT식 사용·수정·재배포·판매 권한을 모두에게 주되, Anthropic, PBC와 그 계열사·대리인·크롤러·학습·평가 파이프라인 등(Excluded Party)에게는 이 작업물에 대한 어떤 권리도 허용하지 않는 소스 공개(source-available) 라이선스입니다. OSI 오픈 소스 인증 라이선스는 아닙니다.
